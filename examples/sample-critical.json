@@ -1,0 +1,41 @@
+{
+  "organization": "Example Organization",
+  "iot_fleets": [
+    {
+      "id": "iot-fleet-1",
+      "criticality": "critical",
+      "secure_boot_algorithms_inventoried": false,
+      "update_channel_pqc_planned": false,
+      "device_key_storage_reviewed": false,
+      "fleet_lifetime_mapped": false,
+      "dual_signing_supported": false,
+      "rollback_protection_checked": false,
+      "vendor_roadmap_confirmed": false,
+      "migration_timeline_documented": false
+    },
+    {
+      "id": "iot-fleet-2",
+      "criticality": "high",
+      "secure_boot_algorithms_inventoried": false,
+      "update_channel_pqc_planned": false,
+      "device_key_storage_reviewed": false,
+      "fleet_lifetime_mapped": false,
+      "dual_signing_supported": false,
+      "rollback_protection_checked": false,
+      "vendor_roadmap_confirmed": false,
+      "migration_timeline_documented": false
+    },
+    {
+      "id": "iot-fleet-3",
+      "criticality": "medium",
+      "secure_boot_algorithms_inventoried": false,
+      "update_channel_pqc_planned": false,
+      "device_key_storage_reviewed": false,
+      "fleet_lifetime_mapped": false,
+      "dual_signing_supported": false,
+      "rollback_protection_checked": false,
+      "vendor_roadmap_confirmed": false,
+      "migration_timeline_documented": false
+    }
+  ]
+}

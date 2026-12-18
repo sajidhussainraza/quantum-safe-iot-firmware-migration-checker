@@ -1,0 +1,125 @@
+{
+  "tool": "quantum-safe-iot-firmware-migration-checker",
+  "version": "1.0.0",
+  "title": "Quantum Safe IoT Firmware Migration Checker",
+  "organization": "Example Organization",
+  "score": 48.5,
+  "grade": "D",
+  "verdict": "UNGUARDED",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "iot-fleet-1",
+      "score": 46.0,
+      "label": "critical"
+    },
+    {
+      "id": "iot-fleet-2",
+      "score": 54.0,
+      "label": "high"
+    },
+    {
+      "id": "iot-fleet-3",
+      "score": 46.0,
+      "label": "medium"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "critical",
+      "subject": "iot-fleet-1",
+      "id": "secure_boot_algorithms_inventoried",
+      "title": "Secure-boot algorithms not inventoried",
+      "detail": "Unknown boot signatures cannot be migrated.",
+      "fix": "Inventory boot-chain algorithms per device family."
+    },
+    {
+      "severity": "critical",
+      "subject": "iot-fleet-2",
+      "id": "update_channel_pqc_planned",
+      "title": "Update channel PQC not planned",
+      "detail": "Firmware updates are the highest-value signature target.",
+      "fix": "Plan hybrid signing for OTA update packages."
+    },
+    {
+      "severity": "critical",
+      "subject": "iot-fleet-3",
+      "id": "secure_boot_algorithms_inventoried",
+      "title": "Secure-boot algorithms not inventoried",
+      "detail": "Unknown boot signatures cannot be migrated.",
+      "fix": "Inventory boot-chain algorithms per device family."
+    },
+    {
+      "severity": "high",
+      "subject": "iot-fleet-1",
+      "id": "device_key_storage_reviewed",
+      "title": "Device key storage not reviewed",
+      "detail": "Extractable keys defeat any algorithm upgrade.",
+      "fix": "Review secure-element and key-storage design."
+    },
+    {
+      "severity": "high",
+      "subject": "iot-fleet-1",
+      "id": "dual_signing_supported",
+      "title": "Dual signing not supported",
+      "detail": "Transition needs classical plus post-quantum together.",
+      "fix": "Support dual-signed firmware during migration."
+    },
+    {
+      "severity": "high",
+      "subject": "iot-fleet-2",
+      "id": "fleet_lifetime_mapped",
+      "title": "Fleet lifetime not mapped",
+      "detail": "Devices alive in 2040 need decisions today.",
+      "fix": "Map expected service life against quantum timelines."
+    },
+    {
+      "severity": "high",
+      "subject": "iot-fleet-3",
+      "id": "device_key_storage_reviewed",
+      "title": "Device key storage not reviewed",
+      "detail": "Extractable keys defeat any algorithm upgrade.",
+      "fix": "Review secure-element and key-storage design."
+    },
+    {
+      "severity": "high",
+      "subject": "iot-fleet-3",
+      "id": "dual_signing_supported",
+      "title": "Dual signing not supported",
+      "detail": "Transition needs classical plus post-quantum together.",
+      "fix": "Support dual-signed firmware during migration."
+    },
+    {
+      "severity": "medium",
+      "subject": "iot-fleet-1",
+      "id": "vendor_roadmap_confirmed",
+      "title": "Vendor roadmap not confirmed",
+      "detail": "Silicon without PQC support caps the whole fleet.",
+      "fix": "Confirm vendor PQC roadmaps in writing."
+    },
+    {
+      "severity": "medium",
+      "subject": "iot-fleet-2",
+      "id": "rollback_protection_checked",
+      "title": "Rollback protection not checked",
+      "detail": "Downgrade attacks reintroduce classical-only code.",
+      "fix": "Verify anti-rollback counters survive migration."
+    },
+    {
+      "severity": "medium",
+      "subject": "iot-fleet-3",
+      "id": "vendor_roadmap_confirmed",
+      "title": "Vendor roadmap not confirmed",
+      "detail": "Silicon without PQC support caps the whole fleet.",
+      "fix": "Confirm vendor PQC roadmaps in writing."
+    },
+    {
+      "severity": "low",
+      "subject": "iot-fleet-2",
+      "id": "migration_timeline_documented",
+      "title": "Migration timeline not documented",
+      "detail": "Undated IoT migration slips past device lifetimes.",
+      "fix": "Document phases, owners and dates."
+    }
+  ]
+}

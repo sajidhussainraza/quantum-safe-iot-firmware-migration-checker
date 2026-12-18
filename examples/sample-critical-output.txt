@@ -1,0 +1,86 @@
+Quantum Safe IoT Firmware Migration Checker
+===========================================
+Organization: Example Organization
+Score: 0.0/100  Grade: F  Verdict: CRITICAL
+Items assessed: 3  Findings: 24
+
+Item scores:
+  - iot-fleet-1: 0.0/100 (critical)
+  - iot-fleet-2: 0.0/100 (high)
+  - iot-fleet-3: 0.0/100 (medium)
+
+Findings (most severe first):
+[CRITICAL] iot-fleet-1: Secure-boot algorithms not inventoried
+  Unknown boot signatures cannot be migrated.
+  Fix: Inventory boot-chain algorithms per device family.
+[CRITICAL] iot-fleet-1: Update channel PQC not planned
+  Firmware updates are the highest-value signature target.
+  Fix: Plan hybrid signing for OTA update packages.
+[CRITICAL] iot-fleet-2: Secure-boot algorithms not inventoried
+  Unknown boot signatures cannot be migrated.
+  Fix: Inventory boot-chain algorithms per device family.
+[CRITICAL] iot-fleet-2: Update channel PQC not planned
+  Firmware updates are the highest-value signature target.
+  Fix: Plan hybrid signing for OTA update packages.
+[CRITICAL] iot-fleet-3: Secure-boot algorithms not inventoried
+  Unknown boot signatures cannot be migrated.
+  Fix: Inventory boot-chain algorithms per device family.
+[CRITICAL] iot-fleet-3: Update channel PQC not planned
+  Firmware updates are the highest-value signature target.
+  Fix: Plan hybrid signing for OTA update packages.
+[HIGH] iot-fleet-1: Device key storage not reviewed
+  Extractable keys defeat any algorithm upgrade.
+  Fix: Review secure-element and key-storage design.
+[HIGH] iot-fleet-1: Dual signing not supported
+  Transition needs classical plus post-quantum together.
+  Fix: Support dual-signed firmware during migration.
+[HIGH] iot-fleet-1: Fleet lifetime not mapped
+  Devices alive in 2040 need decisions today.
+  Fix: Map expected service life against quantum timelines.
+[HIGH] iot-fleet-2: Device key storage not reviewed
+  Extractable keys defeat any algorithm upgrade.
+  Fix: Review secure-element and key-storage design.
+[HIGH] iot-fleet-2: Dual signing not supported
+  Transition needs classical plus post-quantum together.
+  Fix: Support dual-signed firmware during migration.
+[HIGH] iot-fleet-2: Fleet lifetime not mapped
+  Devices alive in 2040 need decisions today.
+  Fix: Map expected service life against quantum timelines.
+[HIGH] iot-fleet-3: Device key storage not reviewed
+  Extractable keys defeat any algorithm upgrade.
+  Fix: Review secure-element and key-storage design.
+[HIGH] iot-fleet-3: Dual signing not supported
+  Transition needs classical plus post-quantum together.
+  Fix: Support dual-signed firmware during migration.
+[HIGH] iot-fleet-3: Fleet lifetime not mapped
+  Devices alive in 2040 need decisions today.
+  Fix: Map expected service life against quantum timelines.
+[MEDIUM] iot-fleet-1: Rollback protection not checked
+  Downgrade attacks reintroduce classical-only code.
+  Fix: Verify anti-rollback counters survive migration.
+[MEDIUM] iot-fleet-1: Vendor roadmap not confirmed
+  Silicon without PQC support caps the whole fleet.
+  Fix: Confirm vendor PQC roadmaps in writing.
+[MEDIUM] iot-fleet-2: Rollback protection not checked
+  Downgrade attacks reintroduce classical-only code.
+  Fix: Verify anti-rollback counters survive migration.
+[MEDIUM] iot-fleet-2: Vendor roadmap not confirmed
+  Silicon without PQC support caps the whole fleet.
+  Fix: Confirm vendor PQC roadmaps in writing.
+[MEDIUM] iot-fleet-3: Rollback protection not checked
+  Downgrade attacks reintroduce classical-only code.
+  Fix: Verify anti-rollback counters survive migration.
+[MEDIUM] iot-fleet-3: Vendor roadmap not confirmed
+  Silicon without PQC support caps the whole fleet.
+  Fix: Confirm vendor PQC roadmaps in writing.
+[LOW] iot-fleet-1: Migration timeline not documented
+  Undated IoT migration slips past device lifetimes.
+  Fix: Document phases, owners and dates.
+[LOW] iot-fleet-2: Migration timeline not documented
+  Undated IoT migration slips past device lifetimes.
+  Fix: Document phases, owners and dates.
+[LOW] iot-fleet-3: Migration timeline not documented
+  Undated IoT migration slips past device lifetimes.
+  Fix: Document phases, owners and dates.
+
+Note: declared-data audit only. Verify declarations against the live system before acting.

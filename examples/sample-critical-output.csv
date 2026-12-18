@@ -1,0 +1,25 @@
+severity,subject,finding_id,title,detail,fix,score,grade,verdict
+critical,iot-fleet-1,secure_boot_algorithms_inventoried,Secure-boot algorithms not inventoried,Unknown boot signatures cannot be migrated.,Inventory boot-chain algorithms per device family.,0.0,F,CRITICAL
+critical,iot-fleet-1,update_channel_pqc_planned,Update channel PQC not planned,Firmware updates are the highest-value signature target.,Plan hybrid signing for OTA update packages.,0.0,F,CRITICAL
+critical,iot-fleet-2,secure_boot_algorithms_inventoried,Secure-boot algorithms not inventoried,Unknown boot signatures cannot be migrated.,Inventory boot-chain algorithms per device family.,0.0,F,CRITICAL
+critical,iot-fleet-2,update_channel_pqc_planned,Update channel PQC not planned,Firmware updates are the highest-value signature target.,Plan hybrid signing for OTA update packages.,0.0,F,CRITICAL
+critical,iot-fleet-3,secure_boot_algorithms_inventoried,Secure-boot algorithms not inventoried,Unknown boot signatures cannot be migrated.,Inventory boot-chain algorithms per device family.,0.0,F,CRITICAL
+critical,iot-fleet-3,update_channel_pqc_planned,Update channel PQC not planned,Firmware updates are the highest-value signature target.,Plan hybrid signing for OTA update packages.,0.0,F,CRITICAL
+high,iot-fleet-1,device_key_storage_reviewed,Device key storage not reviewed,Extractable keys defeat any algorithm upgrade.,Review secure-element and key-storage design.,0.0,F,CRITICAL
+high,iot-fleet-1,dual_signing_supported,Dual signing not supported,Transition needs classical plus post-quantum together.,Support dual-signed firmware during migration.,0.0,F,CRITICAL
+high,iot-fleet-1,fleet_lifetime_mapped,Fleet lifetime not mapped,Devices alive in 2040 need decisions today.,Map expected service life against quantum timelines.,0.0,F,CRITICAL
+high,iot-fleet-2,device_key_storage_reviewed,Device key storage not reviewed,Extractable keys defeat any algorithm upgrade.,Review secure-element and key-storage design.,0.0,F,CRITICAL
+high,iot-fleet-2,dual_signing_supported,Dual signing not supported,Transition needs classical plus post-quantum together.,Support dual-signed firmware during migration.,0.0,F,CRITICAL
+high,iot-fleet-2,fleet_lifetime_mapped,Fleet lifetime not mapped,Devices alive in 2040 need decisions today.,Map expected service life against quantum timelines.,0.0,F,CRITICAL
+high,iot-fleet-3,device_key_storage_reviewed,Device key storage not reviewed,Extractable keys defeat any algorithm upgrade.,Review secure-element and key-storage design.,0.0,F,CRITICAL
+high,iot-fleet-3,dual_signing_supported,Dual signing not supported,Transition needs classical plus post-quantum together.,Support dual-signed firmware during migration.,0.0,F,CRITICAL
+high,iot-fleet-3,fleet_lifetime_mapped,Fleet lifetime not mapped,Devices alive in 2040 need decisions today.,Map expected service life against quantum timelines.,0.0,F,CRITICAL
+medium,iot-fleet-1,rollback_protection_checked,Rollback protection not checked,Downgrade attacks reintroduce classical-only code.,Verify anti-rollback counters survive migration.,0.0,F,CRITICAL
+medium,iot-fleet-1,vendor_roadmap_confirmed,Vendor roadmap not confirmed,Silicon without PQC support caps the whole fleet.,Confirm vendor PQC roadmaps in writing.,0.0,F,CRITICAL
+medium,iot-fleet-2,rollback_protection_checked,Rollback protection not checked,Downgrade attacks reintroduce classical-only code.,Verify anti-rollback counters survive migration.,0.0,F,CRITICAL
+medium,iot-fleet-2,vendor_roadmap_confirmed,Vendor roadmap not confirmed,Silicon without PQC support caps the whole fleet.,Confirm vendor PQC roadmaps in writing.,0.0,F,CRITICAL
+medium,iot-fleet-3,rollback_protection_checked,Rollback protection not checked,Downgrade attacks reintroduce classical-only code.,Verify anti-rollback counters survive migration.,0.0,F,CRITICAL
+medium,iot-fleet-3,vendor_roadmap_confirmed,Vendor roadmap not confirmed,Silicon without PQC support caps the whole fleet.,Confirm vendor PQC roadmaps in writing.,0.0,F,CRITICAL
+low,iot-fleet-1,migration_timeline_documented,Migration timeline not documented,Undated IoT migration slips past device lifetimes.,"Document phases, owners and dates.",0.0,F,CRITICAL
+low,iot-fleet-2,migration_timeline_documented,Migration timeline not documented,Undated IoT migration slips past device lifetimes.,"Document phases, owners and dates.",0.0,F,CRITICAL
+low,iot-fleet-3,migration_timeline_documented,Migration timeline not documented,Undated IoT migration slips past device lifetimes.,"Document phases, owners and dates.",0.0,F,CRITICAL
